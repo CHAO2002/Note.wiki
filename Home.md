@@ -1,1 +1,3 @@
-Welcome to the Note wiki!
+**INDEX**
+
+* [Recording Video](page-slug)
