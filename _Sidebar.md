@@ -1,7 +1,7 @@
 [HOME](https://gitlab.softpower.com.tw/document/video-related/wikis/home)
 
 **HTML5**
- * [HTML5 Media Tag Support](https://gitlab.softpower.com.tw/document/video-related/wikis/HTML5)
+ * [HTML5 Media Tag Support](https://github.com/CHAO2002/Note/wiki/HTML5)
 
 **Recording**
 
