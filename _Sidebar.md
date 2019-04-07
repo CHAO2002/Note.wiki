@@ -5,7 +5,7 @@
 
 **Recording**
 
- * [Media Stream](https://gitlab.softpower.com.tw/document/video-related/wikis/Media-Stream)
+ * [Media Stream](https://github.com/CHAO2002/Note/wiki/Media-Stream)
  * [WebRTC](https://gitlab.softpower.com.tw/document/video-related/wikis/WebRTC)
 
 **Transcoding** 
