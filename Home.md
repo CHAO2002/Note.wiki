@@ -1,6 +1,6 @@
-## HTML5 <video>
+## Video Related
 
-[HTML5 Media Tag Support](https://github.com/CHAO2002/Note/wiki/HTML5)
+[Codec and HTML5 Video](https://github.com/CHAO2002/Note/wiki/VideoRelated)
 
 ## Recording
 
@@ -10,14 +10,7 @@
 
 ## Transcoding
 
-[Official document](https://ffmpeg.org/ffmpeg.html)
-
-[Encode/H.264](https://trac.ffmpeg.org/wiki/Encode/H.264)
-
-[CH-TW introduction](https://www.mobile01.com/topicdetail.php?f=510&t=4500233)
+[FFmpeg](https://github.com/CHAO2002/Note/wiki/FFmpeg)
 
 ## IOS based
-
-
-## Sidebar
-[Manager](https://gitlab.softpower.com.tw/document/video-related/wikis/_sidebar?)
+[Format and Header](https://github.com/CHAO2002/Note/wiki/IOS)
