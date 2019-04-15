@@ -1,7 +1,7 @@
 [HOME](https://github.com/CHAO2002/Note/wiki)
 
 **Video Related**
- * [Codec and HTML5 Video](https://github.com/CHAO2002/Note/wiki/HTML5)
+ * [Codec and HTML5 Video](https://github.com/CHAO2002/Note/wiki/VideoRelated)
 
 **Recording**
 
