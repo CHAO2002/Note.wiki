@@ -14,3 +14,6 @@
 
 **IOS Based** 
  * [Format and Header](https://github.com/CHAO2002/Note/wiki/IOS)
+
+**Jhipster**
+ * [Environment and installation](https://github.com/CHAO2002/Note/wiki/Jhipster)
