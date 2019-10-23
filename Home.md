@@ -1,16 +1,19 @@
 ## Video Related
 
-[Codec and HTML5 Video](https://github.com/CHAO2002/Note/wiki/VideoRelated)
+* [Codec and HTML5 Video](https://github.com/CHAO2002/Note/wiki/VideoRelated)
 
 ## Recording
 
-[Media Stream](https://github.com/CHAO2002/Note/wiki/Media-Stream)
+* [Media Stream](https://github.com/CHAO2002/Note/wiki/Media-Stream)
 
 [WebRTC](https://github.com/CHAO2002/Note/wiki/WebRTC)
 
 ## Transcoding
 
-[FFmpeg](https://github.com/CHAO2002/Note/wiki/FFmpeg)
+* [FFmpeg](https://github.com/CHAO2002/Note/wiki/FFmpeg)
 
 ## IOS based
-[Format and Header](https://github.com/CHAO2002/Note/wiki/IOS)
+* [Format and Header](https://github.com/CHAO2002/Note/wiki/IOS)
+
+## Jhipster
+* [Environment and installation](https://github.com/CHAO2002/Note/wiki/Jhipster)
