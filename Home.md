@@ -16,3 +16,6 @@
 
 ## Jhipster
 * [Environment and installation](https://github.com/CHAO2002/Note/wiki/Jhipster)
+
+## React Learning
+* [Javascript](https://github.com/CHAO2002/Note/wiki/Javascript)
