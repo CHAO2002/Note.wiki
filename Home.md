@@ -5,8 +5,7 @@
 ## Recording
 
 * [Media Stream](https://github.com/CHAO2002/Note/wiki/Media-Stream)
-
-[WebRTC](https://github.com/CHAO2002/Note/wiki/WebRTC)
+* [WebRTC](https://github.com/CHAO2002/Note/wiki/WebRTC)
 
 ## Transcoding
 
