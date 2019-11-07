@@ -37,11 +37,11 @@ Deploy back-end server again.
 ## Path
 * {project_root}/src/main/webapp/app/config/icon-loader.ts
 ## Register
-1. import {iconName } from "@fortawesome/free-solid-svg-icons/{iconName }";
+1. `import {iconName } from "@fortawesome/free-solid-svg-icons/{iconName }";`
 1. Add icon to const "loadIcons".
 1. the iconName is startwith fa and only used in react registration
 ## Usage
-1. import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+1. `import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';`
 1. `<FontAwesomeIcon icon="{iconName}"/>`
 1. iconName is the same name in the official website.
 
