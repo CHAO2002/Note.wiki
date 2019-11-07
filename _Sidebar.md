@@ -17,6 +17,7 @@
 
 **Jhipster**
 * [Environment and installation](https://github.com/CHAO2002/Note/wiki/Jhipster)
+* [File Architecture](https://github.com/CHAO2002/Note/wiki/File-Architecture)
 
 **React Learning**
 * [Javascript](https://github.com/CHAO2002/Note/wiki/Javascript)
