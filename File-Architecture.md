@@ -23,12 +23,38 @@
 ## Removed
 * There is **no** removed function here.
 * Highly recommend that comment the version everytime before execute the database import.
-## Create
+## Recreate
 * Basically, this process will create table automatically while the back-end server deployed.
 * If there is the need to recreate the non-existing table in Database
 Because there is the record of table creation in while generation.
 Go to the databasechangelog table to removed the record related the table which need to be recreated.
 Deploy back-end server again.
+
+
+# React related path
+## Front-end main path
+* {project_root}/src/main/webapp/app/app.tsx
+## Router path
+* {project_root}/src/main/webapp/app/routes.tsx
+## Store path
+* {project_root}/src/main/webapp/app/config/store.ts
+## Entities path
+* {project_root}/src/main/webapp/app/entities
+## Model path
+* {project_root}/src/main/webapp/app/shared/model
+## Reducers path
+* {project_root}/src/main/webapp/app/shared/reducers
+## Internationalization
+* {project_root}/src/main/resources/i18n
+* {project_root}/src/main/webapp/i18n
+## Home path
+* {project_root}/src/main/webapp/app/modules/home
+## Login path
+* {project_root}/src/main/webapp/app/modules/login
+## Header path
+* {project_root}/src/main/webapp/app/shared/layout/header
+## Footer path
+* {project_root}/src/main/webapp/app/shared/layout/footer
 
 
 # Icon setting
