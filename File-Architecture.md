@@ -32,28 +32,28 @@ Deploy back-end server again.
 
 
 # React related path
-## Front-end main path
+## Front-end main
 * {project_root}/src/main/webapp/app/app.tsx
-## Router path
+## Router
 * {project_root}/src/main/webapp/app/routes.tsx
-## Store path
+## Store
 * {project_root}/src/main/webapp/app/config/store.ts
-## Entities path
+## Entities
 * {project_root}/src/main/webapp/app/entities
-## Model path
+## Model
 * {project_root}/src/main/webapp/app/shared/model
-## Reducers path
+## Reducers
 * {project_root}/src/main/webapp/app/shared/reducers
 ## Internationalization
 * {project_root}/src/main/resources/i18n
 * {project_root}/src/main/webapp/i18n
-## Home path
+## Home page
 * {project_root}/src/main/webapp/app/modules/home
-## Login path
+## Login
 * {project_root}/src/main/webapp/app/modules/login
-## Header path
+## Header
 * {project_root}/src/main/webapp/app/shared/layout/header
-## Footer path
+## Footer
 * {project_root}/src/main/webapp/app/shared/layout/footer
 
 
