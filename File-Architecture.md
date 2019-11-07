@@ -42,7 +42,7 @@ Deploy back-end server again.
 1. the iconName is startwith fa and only used in react registration
 ## Usage
 1. import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-1. <FontAwesomeIcon icon="{iconName}"/>
+1. `<FontAwesomeIcon icon="{iconName}"/>`
 1. iconName is the same name in the official website.
 
 
