@@ -23,13 +23,22 @@
 ## Removed
 * There is **no** removed function here.
 * Highly recommend that comment the version everytime before execute the database import.
+## Update
+* `mvn compile liquibase:diff`
+* `gradle liquibaseDiffChangelog`
 ## Recreate
 * Basically, this process will create table automatically while the back-end server deployed.
 * If there is the need to recreate the non-existing table in Database
 Because there is the record of table creation in while generation.
 Go to the databasechangelog table to removed the record related the table which need to be recreated.
 Deploy back-end server again.
+## Note
+* There is no way to use jdl to modify the jhi_user table,
 
+There is only way to use ManyToOne relationship connect to user model.(independent of user table)
+* There is the required setting in the relationship. For example:
+
+`relationship ManyToOne { Certificate{name required} to CertificateAuthority}`
 
 # React related path
 ## Front-end main
