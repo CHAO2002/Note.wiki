@@ -1,11 +1,11 @@
 [HOME](https://github.com/CHAO2002/Note/wiki)
 
-## ***Front-end***
+## ***Front-End***
 **React Learning**
 * [Javascript](https://github.com/CHAO2002/Note/wiki/Javascript)
 * [React](https://github.com/CHAO2002/Note/wiki/React)
 
-## ***Back-end***
+## ***Back-End***
 
 
 ## ***Tool***
