@@ -24,7 +24,9 @@
 * `--interactive , -i` Keep STDIN open even if not attached
 * `--tty , -t` 	Allocate a pseudo-TTY (assign a terminal)
 
-*`docker commit [OPTIONS] CONTAINER [REPOSITORY[:TAG]]` Create a new image from a container’s changes ***This is convenient but not Recommended because comparing to Dockerfile, it is hard for user know what environment of committed image installed exactly**
+*`docker commit [OPTIONS] CONTAINER [REPOSITORY[:TAG]]` Create a new image from a container’s changes
+
+***This is convenient but not Recommended because comparing to Dockerfile, it is hard for user know what environment of committed image installed exactly**
 
 * `--author , -a` Author (e.g., “John Hannibal Smith hannibal@a-team.com”)
 * `--change , -c` Apply Dockerfile instruction to the created image
@@ -52,14 +54,18 @@
 
 5. `docker stop [OPTIONS] CONTAINER [CONTAINER...]` Stop one or more running containers
 
-6. `docker rm [OPTIONS] CONTAINER [CONTAINER...]` Remove one or more containers  ***Stop the container before removing or use force option**
+6. `docker rm [OPTIONS] CONTAINER [CONTAINER...]` Remove one or more containers
+
+***Stop the container before removing or use force option**
 
 * `--force , -f` Force the removal of a running container (uses SIGKILL)
 * `--volumes , -v` 	Remove anonymous volumes associated with the container
 
 7. `docker rmi [OPTIONS] IMAGE [IMAGE...]` Remove one or more images 
 
-* `--force , -f` Force the removal of a running container (uses SIGKILL) ***Remove all dependent containers before removing**
+***Remove all dependent containers before removing**
+
+* `--force , -f` Force the removal of a running container (uses SIGKILL)
 
 ## Info related
 1. `docker info [OPTIONS]` Display system-wide information
@@ -80,8 +86,6 @@
 
 * `--follow , -f` Follow log output
 * `--timestamps , -t` Show timestamps
-
-
 
 ***
 
