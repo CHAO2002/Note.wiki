@@ -50,14 +50,14 @@
 
 4. `docker restart [OPTIONS] CONTAINER [CONTAINER...]` Restart one or more containers
 
-6. `docker stop [OPTIONS] CONTAINER [CONTAINER...]` Stop one or more running containers
+5. `docker stop [OPTIONS] CONTAINER [CONTAINER...]` Stop one or more running containers
 
-7. `docker rm [OPTIONS] CONTAINER [CONTAINER...]` Remove one or more containers  ***Stop the container before removing or use force option**
+6. `docker rm [OPTIONS] CONTAINER [CONTAINER...]` Remove one or more containers  ***Stop the container before removing or use force option**
 
 * `--force , -f` Force the removal of a running container (uses SIGKILL)
 * `--volumes , -v` 	Remove anonymous volumes associated with the container
 
-8. `docker rmi [OPTIONS] IMAGE [IMAGE...]` Remove one or more images 
+7. `docker rmi [OPTIONS] IMAGE [IMAGE...]` Remove one or more images 
 
 * `--force , -f` Force the removal of a running container (uses SIGKILL) ***Remove all dependent containers before removing**
 
