@@ -24,7 +24,7 @@
 * `--interactive , -i` Keep STDIN open even if not attached
 * `--tty , -t` 	Allocate a pseudo-TTY (assign a terminal)
 
-*`docker commit [OPTIONS] CONTAINER [REPOSITORY[:TAG]]` Create a new image from a container’s changes ***This is convenient but not Recommended because comparing to Dockerfile, it is hard for user know what environment the commited image installed exactly**
+*`docker commit [OPTIONS] CONTAINER [REPOSITORY[:TAG]]` Create a new image from a container’s changes ***This is convenient but not Recommended because comparing to Dockerfile, it is hard for user know what environment of committed image installed exactly**
 
 * `--author , -a` Author (e.g., “John Hannibal Smith hannibal@a-team.com”)
 * `--change , -c` Apply Dockerfile instruction to the created image
