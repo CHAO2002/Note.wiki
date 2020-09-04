@@ -4,19 +4,19 @@
 
 APT (Advanced Package Tool) is the command line tool to interact with the packaging system. There is already dpkg commands to manage it. But APT is a more friendly way to handle packaging. You can use it to find and install new packages, upgrade packages, remove the packages etc.
 
-1. `sudo apt update` apt actually works on a database of available packages. If the database is not updated, the system won’t know if there are any newer packages available. This is why updating the repository should be the first thing to do in in any Linux system after a fresh install.
+1. `apt-get update` apt actually works on a database of available packages. If the database is not updated, the system won’t know if there are any newer packages available. This is why updating the repository should be the first thing to do in in any Linux system after a fresh install.
 
-2. `apt upgrade` Once you have updated the package database, you can now upgrade the installed packages. The most convenient way is to upgrade all the packages that have available updates.
+2. `apt-get upgrade` Once you have updated the package database, you can now upgrade the installed packages. The most convenient way is to upgrade all the packages that have available updates.
 
 3. `apt-get install [OPTIONS] [package_name]...` install specific package.
 * `--no-upgrade` install specific package without upgrading.
 * `apt-get install [package_name]=[version_number]` install package with specific version.
 
-4. `apt remove [package_name]` remove specific package.
+4. `apt-get remove [package_name]` remove specific package.
 
-5. `apt search <search term>` searching for packages.
+5. `apt-cache search <search term>` searching for packages.
 
-6. `apt show <package_name>` know more about a package before installing or removing it.
+6. `apt-cache show <package_name>` know more about a package before installing or removing it.
 
 7. `apt list --installed` ee all the installed packages on the system with installed option.
 
@@ -95,6 +95,7 @@ To search for a file that contains two or more words, use an asterisk (*).
 
 ## Reference
 * [apt command guide](https://itsfoss.com/apt-command-guide/)
+* [apt vs apt-get](https://itsfoss.com/apt-vs-apt-get-difference/)
 * [difference between autoclean/autoremove/clean](https://askubuntu.com/questions/3167/what-is-difference-between-the-options-autoclean-autoremove-and-clean)
 * [hostinger Linux commands](https://www.hostinger.com/tutorials/linux-commands)
 * [chmod tutorial](https://www.computerhope.com/unix/uchmod.htm)
