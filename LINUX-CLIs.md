@@ -31,7 +31,7 @@
 6. `touch` create a blank new file through the Linux command line.
 
 ## Permission Related
-1.`sudo` Short for “SuperUser Do”, this command enables you to perform tasks that require administrative or root permissions.
+1. `sudo` Short for “SuperUser Do”, this command enables you to perform tasks that require administrative or root permissions.
 
 ***Need to be installed before using**
 
