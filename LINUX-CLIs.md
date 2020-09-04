@@ -54,6 +54,16 @@ To search for a file that contains two or more words, use an asterisk (*).
 
 3. `grep [keyword] [filename]` lets you search through all the text in a given file.
 
+## Others
+1. `ping [ip address]` check your connectivity status to a server.
+
+2. `wget [url]` download files from the internet.
+
+3. `echo [string] >> [filename]` move some data into a file.
+
+4. `zip` compress your files into a zip archive.
+
+5. `unzip` extract the zipped files from a zip archive.
 
 ***
 
