@@ -73,7 +73,6 @@ APT (Advanced Package Tool) is the command line tool to interact with the packag
 3. `chown` change or transfer the ownership of a file to the specified username.
 
 ## Search Related
-
 1. `locate` just like the search command in Windows.
 * `locate -i` search with case-insensitive.
 
@@ -94,11 +93,19 @@ To search for a file that contains two or more words, use an asterisk (*).
 
 5. `unzip` extract the zipped files from a zip archive.
 
+## SED
+`sed OPTIONS... [SCRIPT] [INPUTFILE...] `
+
+* SED is a powerful text stream editor. Can do insertion, deletion, search and replace(substitution).
+* SED command in unix supports regular expression which allows it perform complex pattern matching.
+* More detailed please see the last one of references.
+
 ***
 
-## Reference
+## References
 * [apt command guide](https://itsfoss.com/apt-command-guide/)
 * [apt vs apt-get](https://itsfoss.com/apt-vs-apt-get-difference/)
 * [difference between autoclean/autoremove/clean](https://askubuntu.com/questions/3167/what-is-difference-between-the-options-autoclean-autoremove-and-clean)
 * [hostinger Linux commands](https://www.hostinger.com/tutorials/linux-commands)
 * [chmod tutorial](https://www.computerhope.com/unix/uchmod.htm)
+* [SED command in Linux](https://www.geeksforgeeks.org/sed-command-linux-set-2/?ref=lbp)
