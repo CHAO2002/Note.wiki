@@ -10,19 +10,22 @@ APT (Advanced Package Tool) is the command line tool to interact with the packag
 
 3. `apt-get install [OPTIONS] [package_name]...` install specific package.
 * `--no-upgrade` install specific package without upgrading.
+* `-y` skip the asking while installing
 * `apt-get install [package_name]=[version_number]` install package with specific version.
 
 4. `apt-get remove [package_name]` remove specific package.
 
-5. `apt-cache search <search term>` searching for packages.
+5. `apt-cache policy [package_name]` show the pinning priorities for all available versions and sources of a given package.
 
-6. `apt-cache show <package_name>` know more about a package before installing or removing it.
+6. `apt-cache search [search term]` searching for packages.
 
-7. `apt list --installed` ee all the installed packages on the system with installed option.
+7. `apt-cache show [package_name]` know more about a package before installing or removing it.
 
-8. `apt-get clean` clean clears out the local repository of retrieved package files.
+8. `apt list --installed` see all the installed packages on the system with installed option.
 
-9. `apt-get autoclean` Like clean, autoclean clears out the local repository of retrieved package files. The difference is that it only removes package files that can no longer be downloaded, and are largely useless.
+9. `apt-get clean` clean clears out the local repository of retrieved package files.
+
+10. `apt-get autoclean` Like clean, autoclean clears out the local repository of retrieved package files. The difference is that it only removes package files that can no longer be downloaded, and are largely useless.
 
 10. `apt-get autoremove` is used to remove packages that were automatically installed to satisfy dependencies for some package and that are no more needed.
 
