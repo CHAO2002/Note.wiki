@@ -34,6 +34,11 @@
 19. Build SSH connection to authentication agent, see the first of reference.
 20. git clone the buyippee project under the volume folder
 21. `chmod -R 777 [the path of project]` open the permission of writing for the remote connect from local VScode.
+22. Remote SSH Linux Folder by VSCode, see the second of reference.
+23. Download the setting file from UAT server by FTP.
+* ./newVer/cms/protected/config/database.php
+* ./newVer/protected/config/database.php
+* ./include/inc.config.php
 
 *Optional if download file from the buyippee under Repository docker-build-file(have done while building)
 
