@@ -36,11 +36,13 @@
 1. `docker ps [OPTIONS]` List containers
 
 * `--all , -a` Show all containers (default shows just running)
+* `--format` Pretty-print images using a Go template
 * `--quiet , -q` Only display numeric IDs
 
 2. `docker images [OPTIONS] [REPOSITORY[:TAG]]` List images
 
-* `--all , -a` Show all containers (default shows just running)
+* `--all , -a` Show all images (default hides intermediate images)
+* `--format` Pretty-print images using a Go template
 * `--quiet , -q` Only display numeric IDs
 
 ## Action Related
