@@ -69,3 +69,5 @@
 ## Reference
 * [Permission denied (publickey)](https://blog.csdn.net/YanceChen2013/article/details/82218356)
 * [VSCode Remote SSH Linux Folder](https://www.footmark.info/software/editor/vscode-remote-ssh-linux-folder/)
+* [Apache log directory](https://stackoverflow.max-everyday.com/2019/04/apache-log-dir/)
+* [Apache Logging Basics](https://www.loggly.com/ultimate-guide/apache-logging-basics/)
