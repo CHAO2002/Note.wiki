@@ -45,7 +45,7 @@ APT (Advanced Package Tool) is the command line tool to interact with the packag
 ## Action Related
 1. `cp [filename] [destination]` copy files from the current directory to a different directory.
 
-2. `mv` to move files, although it can also be used to rename files.
+2. `mv [filename] [destination]` to move files, although it can also be used to rename files.
 
 3. `mkdir` make a new directory.
 
