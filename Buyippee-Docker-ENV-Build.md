@@ -15,7 +15,7 @@
 * the default root of Apache is /var/www/html
 * edit the /etc/apache2/apache2.conf 
 * edit the /etc/apache2/sites-available/000-default.conf
-14. *Add the pass permission of the volume folder
+14. *Add the connect permission of the volume folder
 <pre><code>
 &lt;Directory [the path of volume folder]&gt;
     Options FollowSymLinks
