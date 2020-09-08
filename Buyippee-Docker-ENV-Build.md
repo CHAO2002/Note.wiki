@@ -1,4 +1,4 @@
-# Steps
+# Build Steps
 1. Get the info of server.
 2. Login the server with SSH client.
 3. Build or download Dockerfile from the buyippee under Repository [docker-build-file](https://github.com/continental-it/docker-build-file).
