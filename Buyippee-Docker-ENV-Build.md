@@ -51,7 +51,7 @@
 * [WinSCP](https://winscp.net/eng/download.php)
 * [XFTP](https://www.netsarang.com/en/xftp/)
 
-## Code Editor
+## IDE(IDE(Integrated Development Environment))
 * [VSCode](https://code.visualstudio.com/)
 
 # The usage list of buyippee version
