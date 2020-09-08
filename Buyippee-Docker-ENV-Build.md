@@ -30,7 +30,7 @@
 * the default value of ${APACHE_LOG_DIR} is /var/log/apache2
 16. *`a2enmod rewrite` turn on the rewrite mode of Apache server
 17. *`a2enmod headers` turn on the headers mode of Apache server
-18. `service apache2 restart` **Remember to restart Apache server when there is any change of the setting of server.**
+18. `service apache2 restart` **Remember to restart Apache server whenever the setting of server changed.**
 19. Build SSH connection to authentication agent, see the first of reference.
 20. git clone the buyippee project under the volume folder
 21. `chmod -R 777 [the path of project]` enable the writing permission of project for the remote connection from local IDE.
