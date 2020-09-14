@@ -2,3 +2,6 @@
 
 * The similar concept of **service** in Spring can be set in the **components** in Yii.
 * Components need to be registered before using it in other controllers.
+* the end of PHP ?> can be omitted in PHP file.
+* The usage of EOF need to remove all indent of contents or it will cause "BAD REQUEST" in request.
+* The end of EOF need to be alone a line.
