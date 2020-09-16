@@ -7,7 +7,7 @@
 * the end of PHP ?> can be omitted in PHP file.
 * `define([name], [value]);` Works OUTSIDE of a class definition.
 * `const [name]=[value];` Works INSIDE of a class definition, don't need to use`#` before name; use this const with `self::[name]`.
-* some common function need to be imported before using, for example: `use Datetime;` or `use Exception`;
+* some common functions need to be imported before using, for example: `use Datetime;` or `use Exception`;
 
 ## EOF
 * The usage of EOF need to remove all indent of contents or it will cause "BAD REQUEST" in request.
