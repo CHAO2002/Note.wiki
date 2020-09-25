@@ -9,6 +9,8 @@
 1. Create container by `docker run` with setting volume, see [Docker CLIs](https://github.com/CHAO2002/Note/wiki/Docker)
 1. The new created container will show in `docker ps -a`
 1. `docker exec` to Login the container if it is running, see [Docker CLIs](https://github.com/CHAO2002/Note/wiki/Docker)
+1. Continue steps depend on the environment of project.
+
 
 ## Apache server
 > [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / buyippee environment: 
@@ -44,10 +46,9 @@
 10. `service apache2 restart` **Remember to restart Apache server whenever the setting of server changed.**
 11. Build HTTPS/SSH(see the first of reference) connection to authentication agent.
 12. Git clone the buyippee project under the volume folder
-13. `chmod -R 777 [the path of project]` enable the writing permission of project for the remote connection from local IDE.
-14. SSH remote connection to Linux Folder by VSCode, see the second of reference.
 
 *Optional if download file from the buyippee under Repository docker-build-file(have done while building)
+
 
 ## NginX server
 > [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / nginx-laravel-php72 environment: 
@@ -57,27 +58,72 @@
 > * composer: 1.10.10
 > * Laravel: 5.7.29
 
+## Remote connection from IDE
+1. `chmod -R 777 [the path of project]` enable the writing permission of project for the remote connection from local IDE.
+2. SSH remote connection to Linux Folder by VSCode, see the second of reference.
+
 ***
 
-# Projects Specific Build Steps:
+# Projects Specic Bifuild Steps:
+
 ## buyippee-hk
 * Environment: Apache server
+1. Create dictionary under the project.
+* ~/assets
+* ~/barcode
+* ~/barcode/pdf
+* ~/cms/assets
+* ~/cms/protected/runtime
+* ~/logs
+* ~/protected/runtime
+* ~/userUpload
+* ~/upload
+
+2. Chmod the target folder below:
+* ~/barcode
+* ~/barcode/pdf
+* ~/protected/runtime
+* ~/cms/protected/runtime
+* ~/logs
+
+3. Download zip file from [production server](https://www.buyippee.com/upload/File/common_library.zip)
+4. Unzip the zip file and place all under the root of project.(~/)
+
 
 ## buyippee-tw-hk
 * Environment: Apache server
+1. Chmod the target folder so that the setting files can be uploaded by FTP.
+2. Download the setting file from container uat-buyippee-tw-admin by FTP.
+* ~/include/inc.config.php
+
 
 ## buyippee-tw-tw
 * Environment: Apache server
-1. Download the setting file from UAT server by FTP.
-* ./newVer/cms/protected/config/database.php
-* ./newVer/protected/config/database.php
-* ./include/inc.config.php
+1. Chmod the target folder so that the setting files can be uploaded by FTP.
+2. Download the setting file from container uat-buyippee-tw-view by FTP.
+* ~/newVer/cms/protected/config/database.php
+* ~/newVer/protected/config/database.php
+* ~/include/inc.config.php
+
 
 ## buyippee-tw-dbsync
 * Environment: NginX server
+* **Don't run `composer update` or `composer install` on the live server because it will use a lot of memory resource.**
+1. Run `composer update` in a local environment or download composer.lock file from container uat-buyippee-tw-dbsync.
+1. Upload composer.lock file under the root of project.
+1. Run `composer install` on the live server.
+1. Write the setting file ~/src/GlobalSetting.php or download this from container uat-buyippee-tw-dbsync.
+1. Write the bash file outside the project or download run_dbsync.sh from container uat-buyippee-tw-dbsync.
+1. Run the bash file with nohup so that it can run as PID under background and can reference run_command.sample from container uat-buyippee-tw-dbsync.
+1. Save the PID as environment variable so that can monitor or kill it in the future. For instance, `HISPID=$!`.
+1. Go to /logs to see if there is records in the dbsync.log file.
 
 ## buyippee-tw-mail-service
 * Environment: NginX server
+* **Don't run `composer update` or `composer install` on the live server because it will use a lot of memory resource.**
+1. Run `composer update` in a local environment  or download composer.lock file from container uat-buyippee-tw-mailer.
+1. Upload composer.lock file under the root of project.
+1. Run `composer install` on the live server.
 
 ***
 
