@@ -1,22 +1,31 @@
 # Common Build Steps
 ## Docker build
 1. Get the info of server.
-2. Login the server with SSH client.
-3. Build or download Dockerfile from the buyippee under Repository [docker-build-file](https://github.com/continental-it/docker-build-file).
-4. Check if there are the needed files in the same directory of Dockerfile.
-5. Create image by `docker build`, see [Docker CLIs](https://github.com/CHAO2002/Note/wiki/Docker)
-6. The new created image will show in `docker images`
-7. Create container by `docker run` with setting volume, see [Docker CLIs](https://github.com/CHAO2002/Note/wiki/Docker)
-8. The new created container will show in `docker ps -a`
-9. `docker exec` to Login the container if it is running, see [Docker CLIs](https://github.com/CHAO2002/Note/wiki/Docker)
-10. `php -v` & `apache2 -v` check the version of PHP(5.5.9) and Apache(2.4.7).
-11. `service apache2 status` check if the Apache server is running
-12. *install php5-mysql, sudo, vim, git, composer.
-13. *change the root of Apache to the volume folder which be set while running a container.
+1. Login the server with SSH client.
+1. Build or download Dockerfile from the buyippee under Repository [docker-build-file](https://github.com/continental-it/docker-build-file).
+1. Check if there are the needed files in the same directory of Dockerfile.
+1. Create image by `docker build`, see [Docker CLIs](https://github.com/CHAO2002/Note/wiki/Docker)
+1. The new created image will show in `docker images`
+1. Create container by `docker run` with setting volume, see [Docker CLIs](https://github.com/CHAO2002/Note/wiki/Docker)
+1. The new created container will show in `docker ps -a`
+1. `docker exec` to Login the container if it is running, see [Docker CLIs](https://github.com/CHAO2002/Note/wiki/Docker)
+
+## Apache server
+> [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / buyippee environment: 
+> * Ubuntu: 14.04
+> * PHP: 5.5.9
+> * Apache: 2.4.7
+> * composer: 1.10.10
+> * Yii: 1.1
+
+1. *install php5, apache2, sudo, vim, git, composer.
+2. `php -v` & `apache2 -v` check the version of PHP(5.5.9) and Apache(2.4.7).
+3. `service apache2 status` check if the Apache server is running
+4. *change the root of Apache to the volume folder which be set while running a container.
 * the default root of Apache is /var/www/html
 * edit the /etc/apache2/apache2.conf 
 * edit the /etc/apache2/sites-available/000-default.conf
-14. *Add the connect permission of the volume folder
+5. *Add the connect permission of the volume folder
 <pre><code>
 &lt;Directory [the path of volume folder]&gt;
     Options FollowSymLinks
@@ -24,72 +33,53 @@
     Require all granted
 &lt;/Directory&gt;
 </pre></code>
-15. *change the log position of Apache to the volume folder
+6. *change the log position of Apache to the volume folder
 * the config is in the ErrogLog of /etc/apache2/sites-available/000-default.conf
 * the value of ErrogLog is ${APACHE_LOG_DIR}/error.log
 * the value setting is stored in /etc/apache2/envvars
 * the default value of ${APACHE_LOG_DIR} is /var/log/apache2
-16. *`a2enmod rewrite` turn on the rewrite mode of Apache server
-17. *`a2enmod headers` turn on the headers mode of Apache server
-18. `service apache2 restart` **Remember to restart Apache server whenever the setting of server changed.**
-19. Build SSH connection to authentication agent, see the first of reference.
-20. git clone the buyippee project under the volume folder
-21. `chmod -R 777 [the path of project]` enable the writing permission of project for the remote connection from local IDE.
-22. SSH remote connection to Linux Folder by VSCode, see the second of reference.
-23. Download the setting file from UAT server by FTP.
+7. *install php5-mysql, php5-fpm, php5-mcrypt, php5-curl, php5-dev 
+8. *`a2enmod rewrite` turn on the rewrite mode of Apache server
+9. *`a2enmod headers` turn on the headers mode of Apache server
+10. `service apache2 restart` **Remember to restart Apache server whenever the setting of server changed.**
+11. Build HTTPS/SSH(see the first of reference) connection to authentication agent.
+12. Git clone the buyippee project under the volume folder
+13. `chmod -R 777 [the path of project]` enable the writing permission of project for the remote connection from local IDE.
+14. SSH remote connection to Linux Folder by VSCode, see the second of reference.
+
+*Optional if download file from the buyippee under Repository docker-build-file(have done while building)
+
+## NginX server
+> [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / nginx-laravel-php72 environment: 
+> * Ubuntu: 18.04
+> * PHP: 7.2.24
+> * NginX: 1.16.1
+> * composer: 1.10.10
+> * Laravel: 5.7.29
+
+***
+
+# Projects Specific Build Steps:
+## buyippee-hk
+* Environment: Apache server
+
+## buyippee-tw-hk
+* Environment: Apache server
+
+## buyippee-tw-tw
+* Environment: Apache server
+1. Download the setting file from UAT server by FTP.
 * ./newVer/cms/protected/config/database.php
 * ./newVer/protected/config/database.php
 * ./include/inc.config.php
 
-*Optional if download file from the buyippee under Repository docker-build-file(have done while building)
-
-# Projects specific build steps:
-## buyippee-hk
-> Environment: 
-> * Ubuntu: 14.04
-> * PHP: 5.5.9
-> * Apache: 2.4.7
-> * composer: 1.10.10
-> * Yii: 1.1
-* [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / buyippee
-
-## buyippee-tw-hk
-> Environment: 
-> * Ubuntu: 14.04
-> * PHP: 5.5.9
-> * Apache: 2.4.7
-> * composer: 1.10.10
-> * Yii: 1.1
-* [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / buyippee
-
-## buyippee-tw-tw
-> Environment: 
-> * Ubuntu: 14.04
-> * PHP: 5.5.9
-> * Apache: 2.4.7
-> * composer: 1.10.10
-> * Yii: 1.1
-* [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / buyippee
-
 ## buyippee-tw-dbsync
-> Environment: 
-> * Ubuntu: 
-> * PHP: 7.2.24
-> * NginX: 1.16.1
-> * composer: 1.10.10
-> * Laravel: 
-* [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / nginx-laravel-php72
-* 
+* Environment: NginX server
 
 ## buyippee-tw-mail-service
-> Environment: 
-> * Ubuntu: 
-> * PHP: 7.2.24
-> * NginX: 1.16.1
-> * composer: 1.10.10
-> * Laravel: 
-* [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / nginx-laravel-php72
+* Environment: NginX server
 
+***
 
 # Recommended Tools
 ## SSH client
