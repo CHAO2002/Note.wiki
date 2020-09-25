@@ -1,4 +1,5 @@
-# Build Steps
+# Common Build Steps
+## Docker build
 1. Get the info of server.
 2. Login the server with SSH client.
 3. Build or download Dockerfile from the buyippee under Repository [docker-build-file](https://github.com/continental-it/docker-build-file).
@@ -42,6 +43,54 @@
 
 *Optional if download file from the buyippee under Repository docker-build-file(have done while building)
 
+# Projects specific build steps:
+## buyippee-hk
+> Environment: 
+> * Ubuntu: 14.04
+> * PHP: 5.5.9
+> * Apache: 2.4.7
+> * composer: 1.10.10
+> * Yii: 1.1
+* [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / buyippee
+
+## buyippee-tw-hk
+> Environment: 
+> * Ubuntu: 14.04
+> * PHP: 5.5.9
+> * Apache: 2.4.7
+> * composer: 1.10.10
+> * Yii: 1.1
+* [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / buyippee
+
+## buyippee-tw-tw
+> Environment: 
+> * Ubuntu: 14.04
+> * PHP: 5.5.9
+> * Apache: 2.4.7
+> * composer: 1.10.10
+> * Yii: 1.1
+* [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / buyippee
+
+## buyippee-tw-dbsync
+> Environment: 
+> * Ubuntu: 
+> * PHP: 7.2.24
+> * NginX: 1.16.1
+> * composer: 1.10.10
+> * Laravel: 
+* [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / nginx-laravel-php72
+* 
+
+## buyippee-tw-mail-service
+> Environment: 
+> * Ubuntu: 
+> * PHP: 7.2.24
+> * NginX: 1.16.1
+> * composer: 1.10.10
+> * Laravel: 
+* [Dockerfile](https://github.com/continental-it/docker-build-file/tree/develop) / nginx-laravel-php72
+
+
 # Recommended Tools
 ## SSH client
 * [Putty](https://www.putty.org/)
@@ -71,3 +120,4 @@
 * [VSCode Remote SSH Linux Folder](https://www.footmark.info/software/editor/vscode-remote-ssh-linux-folder/)
 * [Apache log directory](https://stackoverflow.max-everyday.com/2019/04/apache-log-dir/)
 * [Apache Logging Basics](https://www.loggly.com/ultimate-guide/apache-logging-basics/)
+* [Composer killed while updating](https://stackoverflow.com/questions/20667761/composer-killed-while-updating)
