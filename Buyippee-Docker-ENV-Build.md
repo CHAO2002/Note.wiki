@@ -88,6 +88,7 @@
 
 3. Download zip file from [production server](https://www.buyippee.com/upload/File/common_library.zip)
 4. Unzip the zip file and place all under the root of project.(~/)
+5. Download the banner file from 
 
 
 ## buyippee-tw-hk
@@ -104,6 +105,8 @@
 * ~/newVer/cms/protected/config/database.php
 * ~/newVer/protected/config/database.php
 * ~/include/inc.config.php
+3. Edit imgurl in the params of ~/newVer/protected/config/main.php to point the correct image route.
+4. Edit the url in the sendEMailByMailerService function of ~/include/class.mybeemailer.php.
 
 
 ## buyippee-tw-dbsync
@@ -117,6 +120,7 @@
 1. Run the bash file with nohup so that it can run as PID under background and can reference run_command.sample from container uat-buyippee-tw-dbsync.
 1. Save the PID as environment variable so that can monitor or kill it in the future. For instance, `HISPID=$!`.
 1. Go to /logs to see if there is records in the dbsync.log file.
+1. Edit the url in the sendEMailByMailerService function of ~/src/Mailer/BaseMailer.php.
 
 ## buyippee-tw-mail-service
 * Environment: NginX server
