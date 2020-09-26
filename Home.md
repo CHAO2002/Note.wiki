@@ -30,7 +30,3 @@
 **Recording**
 * [Media Stream](https://github.com/CHAO2002/Note/wiki/Media-Stream)
 * [WebRTC](https://github.com/CHAO2002/Note/wiki/WebRTC)
-
-## ***Projects***
-**Buyippee**
-* [ENV Build Steps](https://github.com/CHAO2002/Note/wiki/Buyippee-Docker-ENV-Build)
