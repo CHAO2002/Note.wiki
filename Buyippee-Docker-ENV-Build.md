@@ -88,7 +88,8 @@
 
 3. Download zip file from [production server](https://www.buyippee.com/upload/File/common_library.zip)
 4. Unzip the zip file and place all under the root of project.(~/)
-5. Download the banner file from 
+5. Download the banner resources from container uat-buyippee-hk and place in ~/upload/images.
+6. Edit the url of $api in the MyBeeMailer class of ~/include/class.mybeemailer.v2.php.
 
 
 ## buyippee-tw-hk
@@ -122,12 +123,14 @@
 1. Go to /logs to see if there is records in the dbsync.log file.
 1. Edit the url in the sendEMailByMailerService function of ~/src/Mailer/BaseMailer.php.
 
+
 ## buyippee-tw-mail-service
 * Environment: NginX server
 * **Don't run `composer update` or `composer install` on the live server because it will use a lot of memory resource.**
 1. Run `composer update` in a local environment  or download composer.lock file from container uat-buyippee-tw-mailer.
 1. Upload composer.lock file under the root of project.
 1. Run `composer install` on the live server.
+
 
 ***
 
