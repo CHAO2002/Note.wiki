@@ -1,8 +1,10 @@
 [HOME](https://github.com/CHAO2002/Note/wiki)
 
 ## ***Front-End***
-**React Learning**
-* [Javascript](https://github.com/CHAO2002/Note/wiki/Javascript)
+**Javascript**
+* [ECMAScrip](https://github.com/CHAO2002/Note/wiki/Javascript)
+
+**React**
 * [React](https://github.com/CHAO2002/Note/wiki/React)
 
 ## ***Back-End***
