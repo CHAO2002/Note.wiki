@@ -2,10 +2,10 @@
 
 ## ***Front-End***
 **Javascript**
-* [ECMAScrip](https://github.com/CHAO2002/Note/wiki/Javascript)
+* [ECMAScrip](https://github.com/CHAO2002/Note/wiki/ECMAScrip)
 
 **React**
-* [React](https://github.com/CHAO2002/Note/wiki/React)
+* [Concpet](https://github.com/CHAO2002/Note/wiki/React)
 
 ## ***Back-End***
 
