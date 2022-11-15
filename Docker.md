@@ -1,6 +1,6 @@
 # Architecture
 
-![The architecture of Docker](https://docs.docker.com/images/Container%402x.png)
+![The architecture of Docker](https://docs.docker.com/engine/images/architecture.svg)
 
 # Instruction
 
@@ -11,7 +11,12 @@
 * `--build-arg` Set build-time variables
 * `--no-cache` Do not use cache when building the image
 
-2. `docker run [OPTIONS] IMAGE [COMMAND] [ARG...]` Run a command in a new container
+2. `docker create [OPTIONS] IMAGE [COMMAND] [ARG...]` Create a new container
+
+* `--name` Assign a name to the container
+* `--interactive , -i` Keep STDIN open even if not attached
+
+3. `docker run [OPTIONS] IMAGE [COMMAND] [ARG...]` Run a command in a new container
 
 * `--name` Assign a name to the container
 * `--interactive , -i` Keep STDIN open even if not attached
@@ -19,7 +24,7 @@
 * `--volume , -v` Bind mount a volume
 * `--workdir , -w` Working directory inside the container
 
-3. `docker exec [OPTIONS] CONTAINER COMMAND [ARG...]` Run a command in a running container
+4. `docker exec [OPTIONS] CONTAINER COMMAND [ARG...]` Run a command in a running container
 
 * `--interactive , -i` Keep STDIN open even if not attached
 * `--tty , -t` 	Allocate a pseudo-TTY (assign a terminal)
